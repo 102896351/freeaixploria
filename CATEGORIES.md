@@ -1,0 +1,76 @@
+# AI Tools Directory — Data Snapshot
+
+> Source: [AIxploria](https://www.aixploria.com/) · Scraped 2026-11-26
+> 2407 unique tools across 69 categories.
+
+## Categories
+
+- [Business](categories/business.md) — 12 tools
+- [Productivity](categories/productivity.md) — 12 tools
+- [Video Edition](categories/video-edition.md) — 12 tools
+- [E-mail](categories/e-mail.md) — 12 tools
+- [Education / Studies](categories/education-studies.md) — 12 tools
+- [Extensions ChatGPT](categories/extensions-chatgpt.md) — 12 tools
+- [Files & Spreadsheets](categories/files-spreadsheets.md) — 12 tools
+- [Memory](categories/memory.md) — 12 tools
+- [Search engine](categories/search-engine.md) — 12 tools
+- [Presentation](categories/presentation.md) — 12 tools
+- [Translation](categories/translation.md) — 12 tools
+- [Legal Assistants](categories/legal-assistants.md) — 12 tools
+- [Life Assistants](categories/life-assistants.md) — 12 tools
+- [AI Chat & Assistant](categories/ai-chat-assistant.md) — 12 tools
+- [ChatBots](categories/chatbots.md) — 12 tools
+- [Video Generators](categories/video-generators.md) — 12 tools
+- [Text-to-video](categories/text-to-video.md) — 12 tools
+- [Storytelling Generator](categories/storytelling-generator.md) — 12 tools
+- [Text Generators](categories/text-generators.md) — 12 tools
+- [Prompts & Aids](categories/prompts-aids.md) — 12 tools
+- [Writing & Web SEO](categories/writing-web-seo.md) — 12 tools
+- [Summarizer](categories/summarizer.md) — 12 tools
+- [Art](categories/art.md) — 12 tools
+- [Avatars](categories/avatars.md) — 12 tools
+- [Logo creation](categories/logo-creation.md) — 12 tools
+- [Image editing](categories/image-editing.md) — 12 tools
+- [Image Generators](categories/image-generators.md) — 12 tools
+- [3D model](categories/3d-model.md) — 12 tools
+- [AI Agents](categories/ai-agents.md) — 12 tools
+- [Automation](categories/automation.md) — 12 tools
+- [Voice Cloning](categories/voice-cloning.md) — 12 tools
+- [Audio Editing](categories/audio-editing.md) — 12 tools
+- [Text To Speech](categories/text-to-speech.md) — 12 tools
+- [Music](categories/music.md) — 12 tools
+- [Transcriber](categories/transcriber.md) — 12 tools
+- [E-commerce](categories/e-commerce.md) — 12 tools
+- [Finance](categories/finance.md) — 12 tools
+- [Marketing](categories/marketing.md) — 12 tools
+- [Social Networks](categories/social-networks.md) — 12 tools
+- [Human Resources](categories/human-resources.md) — 12 tools
+- [SEO](categories/seo.md) — 12 tools
+- [Customer Support](categories/customer-support.md) — 12 tools
+- [Sales & Conversion](categories/sales-conversion.md) — 12 tools
+- [Data & Analytics](categories/data-analytics.md) — 12 tools
+- [AI detection](categories/ai-detection.md) — 12 tools
+- [Research & Science](categories/research-science.md) — 12 tools
+- [Assistant Code](categories/assistant-code.md) — 12 tools
+- [LLM models](categories/llm-models.md) — 12 tools
+- [No Code/Low Code](categories/no-code-low-code.md) — 12 tools
+- [Developer Tools](categories/developer-tools.md) — 12 tools
+- [Github Projects](categories/github-projects.md) — 12 tools
+- [Websites & Design](categories/websites-design.md) — 12 tools
+- [Real Estate / Architect](categories/real-estate-architect.md) — 12 tools
+- [Robots and Devices](categories/robots-and-devices.md) — 12 tools
+- [Healthcare](categories/healthcare.md) — 12 tools
+- [Assistive technology (AT)](categories/assistive-technology-at.md) — 12 tools
+- [Face Swap & DeepFake](categories/face-swap-deepfake.md) — 12 tools
+- [Fashion](categories/fashion.md) — 12 tools
+- [Amazing](categories/amazing.md) — 12 tools
+- [Games](categories/games.md) — 12 tools
+- [AI Characters](categories/ai-characters.md) — 12 tools
+- [Dating & Relationships](categories/dating-relationships.md) — 12 tools
+- [RIP AI](categories/rip-ai.md) — 12 tools
+- [AI Simulation](categories/ai-simulation.md) — 12 tools
+- [Travel](categories/travel.md) — 12 tools
+- [Future Tools](categories/future-tools.md) — 12 tools
+- [SuperTools](categories/supertools.md) — 12 tools
+- [AI Useful](categories/ai-useful.md) — 12 tools
+- [AIxploria Selection](categories/aixploria-selection.md) — 12 tools

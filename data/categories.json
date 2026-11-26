@@ -1,0 +1,347 @@
+[
+  {
+    "name": "Business",
+    "slug": "business",
+    "sourceUrl": "https://www.aixploria.com/en/category/business-study/"
+  },
+  {
+    "name": "Productivity",
+    "slug": "productivity",
+    "sourceUrl": "https://www.aixploria.com/en/category/productivity-en/"
+  },
+  {
+    "name": "Video Edition",
+    "slug": "video-edition",
+    "sourceUrl": "https://www.aixploria.com/en/category/video-edition/"
+  },
+  {
+    "name": "E-mail",
+    "slug": "e-mail",
+    "sourceUrl": "https://www.aixploria.com/en/category/e-mail-en/"
+  },
+  {
+    "name": "Education / Studies",
+    "slug": "education-studies",
+    "sourceUrl": "https://www.aixploria.com/en/category/education-en/"
+  },
+  {
+    "name": "Extensions ChatGPT",
+    "slug": "extensions-chatgpt",
+    "sourceUrl": "https://www.aixploria.com/en/category/extensions-chatgpt/"
+  },
+  {
+    "name": "Files & Spreadsheets",
+    "slug": "files-spreadsheets",
+    "sourceUrl": "https://www.aixploria.com/en/category/files-spreadsheets/"
+  },
+  {
+    "name": "Memory",
+    "slug": "memory",
+    "sourceUrl": "https://www.aixploria.com/en/category/memory-en/"
+  },
+  {
+    "name": "Search engine",
+    "slug": "search-engine",
+    "sourceUrl": "https://www.aixploria.com/en/category/search-engine/"
+  },
+  {
+    "name": "Presentation",
+    "slug": "presentation",
+    "sourceUrl": "https://www.aixploria.com/en/category/presentation-en/"
+  },
+  {
+    "name": "Translation",
+    "slug": "translation",
+    "sourceUrl": "https://www.aixploria.com/en/category/translation-ai/"
+  },
+  {
+    "name": "Legal Assistants",
+    "slug": "legal-assistants",
+    "sourceUrl": "https://www.aixploria.com/en/category/legal-assistants/"
+  },
+  {
+    "name": "Life Assistants",
+    "slug": "life-assistants",
+    "sourceUrl": "https://www.aixploria.com/en/category/life-assistants/"
+  },
+  {
+    "name": "AI Chat & Assistant",
+    "slug": "ai-chat-assistant",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-chat-assistant/"
+  },
+  {
+    "name": "ChatBots",
+    "slug": "chatbots",
+    "sourceUrl": "https://www.aixploria.com/en/category/chatbot-ai/"
+  },
+  {
+    "name": "Video Generators",
+    "slug": "video-generators",
+    "sourceUrl": "https://www.aixploria.com/en/category/video-generators/"
+  },
+  {
+    "name": "Text-to-video",
+    "slug": "text-to-video",
+    "sourceUrl": "https://www.aixploria.com/en/category/text-to-video-en/"
+  },
+  {
+    "name": "Storytelling Generator",
+    "slug": "storytelling-generator",
+    "sourceUrl": "https://www.aixploria.com/en/category/storytelling-generator/"
+  },
+  {
+    "name": "Text Generators",
+    "slug": "text-generators",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-text-generators/"
+  },
+  {
+    "name": "Prompts & Aids",
+    "slug": "prompts-aids",
+    "sourceUrl": "https://www.aixploria.com/en/category/prompts-help/"
+  },
+  {
+    "name": "Writing & Web SEO",
+    "slug": "writing-web-seo",
+    "sourceUrl": "https://www.aixploria.com/en/category/writing-web-seo/"
+  },
+  {
+    "name": "Summarizer",
+    "slug": "summarizer",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-summarizer/"
+  },
+  {
+    "name": "Art",
+    "slug": "art",
+    "sourceUrl": "https://www.aixploria.com/en/category/art-en/"
+  },
+  {
+    "name": "Avatars",
+    "slug": "avatars",
+    "sourceUrl": "https://www.aixploria.com/en/category/avatars-en/"
+  },
+  {
+    "name": "Logo creation",
+    "slug": "logo-creation",
+    "sourceUrl": "https://www.aixploria.com/en/category/best-ai-logo-generators/"
+  },
+  {
+    "name": "Image editing",
+    "slug": "image-editing",
+    "sourceUrl": "https://www.aixploria.com/en/category/image-editing/"
+  },
+  {
+    "name": "Image Generators",
+    "slug": "image-generators",
+    "sourceUrl": "https://www.aixploria.com/en/category/image-ai-en/"
+  },
+  {
+    "name": "3D model",
+    "slug": "3d-model",
+    "sourceUrl": "https://www.aixploria.com/en/category/3d-model/"
+  },
+  {
+    "name": "AI Agents",
+    "slug": "ai-agents",
+    "sourceUrl": "https://www.aixploria.com/en/category/best-ai-agents/"
+  },
+  {
+    "name": "Automation",
+    "slug": "automation",
+    "sourceUrl": "https://www.aixploria.com/en/category/automation-ai-workflows/"
+  },
+  {
+    "name": "Voice Cloning",
+    "slug": "voice-cloning",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-voice-cloning/"
+  },
+  {
+    "name": "Audio Editing",
+    "slug": "audio-editing",
+    "sourceUrl": "https://www.aixploria.com/en/category/audio-editing/"
+  },
+  {
+    "name": "Text To Speech",
+    "slug": "text-to-speech",
+    "sourceUrl": "https://www.aixploria.com/en/category/voice-reading/"
+  },
+  {
+    "name": "Music",
+    "slug": "music",
+    "sourceUrl": "https://www.aixploria.com/en/category/music/"
+  },
+  {
+    "name": "Transcriber",
+    "slug": "transcriber",
+    "sourceUrl": "https://www.aixploria.com/en/category/transcriber/"
+  },
+  {
+    "name": "E-commerce",
+    "slug": "e-commerce",
+    "sourceUrl": "https://www.aixploria.com/en/category/e-commerce-en/"
+  },
+  {
+    "name": "Finance",
+    "slug": "finance",
+    "sourceUrl": "https://www.aixploria.com/en/category/finance-en/"
+  },
+  {
+    "name": "Marketing",
+    "slug": "marketing",
+    "sourceUrl": "https://www.aixploria.com/en/category/marketing-ai/"
+  },
+  {
+    "name": "Social Networks",
+    "slug": "social-networks",
+    "sourceUrl": "https://www.aixploria.com/en/category/social-assistants-en/"
+  },
+  {
+    "name": "Human Resources",
+    "slug": "human-resources",
+    "sourceUrl": "https://www.aixploria.com/en/category/human-resources-ai/"
+  },
+  {
+    "name": "SEO",
+    "slug": "seo",
+    "sourceUrl": "https://www.aixploria.com/en/category/seo-ai-tools/"
+  },
+  {
+    "name": "Customer Support",
+    "slug": "customer-support",
+    "sourceUrl": "https://www.aixploria.com/en/category/customer-support/"
+  },
+  {
+    "name": "Sales & Conversion",
+    "slug": "sales-conversion",
+    "sourceUrl": "https://www.aixploria.com/en/category/sales-conversion-leads/"
+  },
+  {
+    "name": "Data & Analytics",
+    "slug": "data-analytics",
+    "sourceUrl": "https://www.aixploria.com/en/category/data-analytics-ai/"
+  },
+  {
+    "name": "AI detection",
+    "slug": "ai-detection",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-detection-en/"
+  },
+  {
+    "name": "Research & Science",
+    "slug": "research-science",
+    "sourceUrl": "https://www.aixploria.com/en/category/research-science-en/"
+  },
+  {
+    "name": "Assistant Code",
+    "slug": "assistant-code",
+    "sourceUrl": "https://www.aixploria.com/en/category/assistant-code-en/"
+  },
+  {
+    "name": "LLM models",
+    "slug": "llm-models",
+    "sourceUrl": "https://www.aixploria.com/en/category/llm-model-ai-en/"
+  },
+  {
+    "name": "No Code/Low Code",
+    "slug": "no-code-low-code",
+    "sourceUrl": "https://www.aixploria.com/en/category/no-code-en/"
+  },
+  {
+    "name": "Developer Tools",
+    "slug": "developer-tools",
+    "sourceUrl": "https://www.aixploria.com/en/category/developer-tools/"
+  },
+  {
+    "name": "Github Projects",
+    "slug": "github-projects",
+    "sourceUrl": "https://www.aixploria.com/en/category/github-project-ai/"
+  },
+  {
+    "name": "Websites & Design",
+    "slug": "websites-design",
+    "sourceUrl": "https://www.aixploria.com/en/category/websites-ai/"
+  },
+  {
+    "name": "Real Estate / Architect",
+    "slug": "real-estate-architect",
+    "sourceUrl": "https://www.aixploria.com/en/category/real-estate/"
+  },
+  {
+    "name": "Robots and Devices",
+    "slug": "robots-and-devices",
+    "sourceUrl": "https://www.aixploria.com/en/category/robots-devices-ai/"
+  },
+  {
+    "name": "Healthcare",
+    "slug": "healthcare",
+    "sourceUrl": "https://www.aixploria.com/en/category/healthcare/"
+  },
+  {
+    "name": "Assistive technology (AT)",
+    "slug": "assistive-technology-at",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-assistive-technology-at/"
+  },
+  {
+    "name": "Face Swap & DeepFake",
+    "slug": "face-swap-deepfake",
+    "sourceUrl": "https://www.aixploria.com/en/category/face-swap-deepfake-en/"
+  },
+  {
+    "name": "Fashion",
+    "slug": "fashion",
+    "sourceUrl": "https://www.aixploria.com/en/category/fashion-en/"
+  },
+  {
+    "name": "Amazing",
+    "slug": "amazing",
+    "sourceUrl": "https://www.aixploria.com/en/category/amazing/"
+  },
+  {
+    "name": "Games",
+    "slug": "games",
+    "sourceUrl": "https://www.aixploria.com/en/category/games-en/"
+  },
+  {
+    "name": "AI Characters",
+    "slug": "ai-characters",
+    "sourceUrl": "https://www.aixploria.com/en/category/best-ai-characters-chatbots-lists/"
+  },
+  {
+    "name": "Dating & Relationships",
+    "slug": "dating-relationships",
+    "sourceUrl": "https://www.aixploria.com/en/category/dating-relationships-ai/"
+  },
+  {
+    "name": "RIP AI",
+    "slug": "rip-ai",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-rip-en/"
+  },
+  {
+    "name": "AI Simulation",
+    "slug": "ai-simulation",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-simulation-3d-world/"
+  },
+  {
+    "name": "Travel",
+    "slug": "travel",
+    "sourceUrl": "https://www.aixploria.com/en/category/travel/"
+  },
+  {
+    "name": "Future Tools",
+    "slug": "future-tools",
+    "sourceUrl": "https://www.aixploria.com/en/category/future-tools-ai/"
+  },
+  {
+    "name": "SuperTools",
+    "slug": "supertools",
+    "sourceUrl": "https://www.aixploria.com/en/category/ai-supertools/"
+  },
+  {
+    "name": "AI Useful",
+    "slug": "ai-useful",
+    "sourceUrl": "https://www.aixploria.com/en/category/ia-useful/"
+  },
+  {
+    "name": "AIxploria Selection",
+    "slug": "aixploria-selection",
+    "sourceUrl": "https://www.aixploria.com/en/category/featured-en/"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "freeaixploria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Structured AI tools dataset sourced from public AIxploria listings",
+  "scripts": {
+    "scrape": "node scripts/scrape.js --discover",
+    "build": "node scripts/build_repo.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
